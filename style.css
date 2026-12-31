@@ -426,7 +426,7 @@ html{
   
   .contact-list{
     grid-column:1/-1;
-    grid-template-columns:1fr 1fr;
+    grid-template-columns:1fr;
     margin-top:22px;
     gap:12px;
     align-items: flex-start; /* */
