@@ -70,6 +70,15 @@ html{
   margin:0;
   letter-spacing:-.02em}
 
+.sidebar small {
+    display: block;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #A99A8C;
+    font-weight: 400;
+    opacity: 0.75;
+}
+
 .role{
   font-size:11px;
   line-height:1.7;
