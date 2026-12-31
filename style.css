@@ -72,11 +72,11 @@ html{
 
 .sidebar-note-fleuron .small {
     display: block;
-    font-size: 11px;
+    font-size: 10px;
     line-height: 1.5;
-    color: #A99A8C;
+    color: #78685A;
+    opacity: 0.65;
     font-weight: 400;
-    opacity: 0.75;
 }
 
 .role{
