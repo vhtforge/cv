@@ -72,7 +72,11 @@ html{
 .side-rule{height:1px;width:52px;background:#b99a82;
   margin:25px 0}
 
-.contact-list{list-style:none;padding:0;margin:0;width:100%;
+.contact-list{
+  list-style:none;
+  padding:0;
+  margin:0;
+  width:100%;
   display:grid;
   gap:16px;
   text-align:left;
@@ -81,7 +85,8 @@ html{
 .contact-list li{
   display:flex;
   align-items:center;
-  gap:10px;min-width:0}
+  gap:10px;
+  min-width:0}
 
 .contact-list a{
   color:var(--white);
@@ -275,7 +280,20 @@ html{
   
   .side-rule,.sidebar-note{display:none}
   
-  .contact-list{grid-column:1/-1;grid-template-columns:1fr 1fr;margin-top:22px;gap:12px;font-size:11px}
+  .contact-list{
+    grid-column:1/-1;
+    grid-template-columns:1fr 1fr;
+    margin-top:22px;
+    gap:12px;
+    align-items: flex-start; /* */
+    width: 100%; /* */
+    font-size:11px
+  }
+
+  .contact-list li {
+    width: 100%;
+    justify-content: flex-start;
+  }
   
   .side-download{grid-column:1/-1;margin-top:18px;max-width:220px;justify-self:center}
   
