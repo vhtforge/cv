@@ -383,27 +383,39 @@ html{
 
 
 @media(max-width:1050px){
-  .site-shell{grid-template-columns:250px minmax(0,1fr)}
+  .site-shell{
+    grid-template-columns:250px minmax(0,1fr)}
   
-  .sidebar-inner{padding:38px 22px 28px}
+  .sidebar-inner{
+    padding:38px 22px 28px}
   
-  .profile-photo{width:145px;height:145px}
+  .profile-photo{
+    width:145px;height:145px}
   
-  .sidebar h1{font-size:25px}
+  .sidebar h1{
+    font-size:25px}
   
-  .topbar{padding:0 24px}
+  .topbar{
+    padding:0 24px}
   
-  .nav-links{gap:13px}
+  .nav-links{
+    gap:13px}
   
-  .nav-links a{font-size:11px}
+  .nav-links a{
+    font-size:11px}
   
-  .hero,.about-section,.experience-section,.skills-section,.education-section,.courses-section,
-.awards-section,.portfolio-section,.footer{padding-left:34px;padding-right:34px}}
+  .hero,.about-section,.experience-section,.skills-section,.education-section,.courses-section,awards-section,.portfolio-section,.footer{
+    padding-left:34px;
+    padding-right:34px}}
 
 
 @media(max-width:760px){
-  .site-shell{display:block}
-  .sidebar{min-height:auto}
+  .site-shell{
+    display:block}
+  
+  .sidebar{
+    min-height:auto}
+  
   .sidebar-inner{
     position:relative;
     min-height:0;
@@ -426,11 +438,11 @@ html{
   
   .contact-list{
     grid-column:1/-1;
-    grid-template-columns:1fr;
+    grid-template-columns:1fr 1fr;
     margin-top:22px;
     gap:12px;
-    align-items: flex-start; /* */
-    width: 100%; /* */
+    align-items: flex-start;
+    width: 100%;
     font-size:11px
   }
 
